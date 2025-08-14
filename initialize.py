@@ -186,6 +186,7 @@ def initialize_agent_executor():
         verbose=True,
         max_iterations=ct.AI_AGENT_MAX_ITERATIONS,
         handle_parsing_errors=True,
+        return_intermediate_steps=True,  # 中間ステップを返す
     )
 
 
